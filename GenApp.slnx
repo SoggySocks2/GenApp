@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/ApiGateway/" />
+  <Folder Name="/ApiGateway/src/">
+    <Project Path="ApiGateway/src/GenApp.Gateway.Api/GenApp.Gateway.Api.csproj" />
+  </Folder>
+  <Folder Name="/ApiGateway/tests/">
+    <Project Path="ApiGateway/tests/GenApp.Gateway.Api.Tests/GenApp.Gateway.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Common/" />
+  <Folder Name="/Common/src/">
+    <Project Path="Common/src/GenApp.SharedKernel/GenApp.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/Common/tests/">
+    <Project Path="Common/tests/GenApp.SharedKernel.Tests/GenApp.SharedKernel.Tests.csproj" />
+  </Folder>
+  <Folder Name="/CoreApp/" />
+  <Folder Name="/CoreApp/src/">
+    <Project Path="CoreApp/src/GenApp.Api/GenApp.Api.csproj" />
+    <Project Path="CoreApp/src/GenApp.Domain/GenApp.Domain.csproj" />
+    <Project Path="CoreApp/src/GenApp.Infrastructure/GenApp.Infrastructure.csproj" />
+    <Project Path="CoreApp/src/GenApp.Models/GenApp.Models.csproj" />
+  </Folder>
+  <Folder Name="/CoreApp/tests/">
+    <Project Path="CoreApp/tests/GenApp.Api.Tests/GenApp.Api.Tests.csproj" />
+    <Project Path="CoreApp/tests/GenApp.Domain.Tests/GenApp.Domain.Tests.csproj" />
+    <Project Path="CoreApp/tests/GenApp.Infrastructure.Tests/GenApp.Infrastructure.Tests.csproj" />
+    <Project Path="CoreApp/tests/GenApp.Shared.Tests/GenApp.Shared.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".copilot-instructions.md" />
+  </Folder>
+</Solution>
